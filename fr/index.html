@@ -681,6 +681,44 @@
     @media (max-width: 900px) { .ip-grid { grid-template-columns: repeat(2, 1fr); } }
     @media (max-width: 640px) { .ip-grid { grid-template-columns: 1fr; gap: 16px; } }
 
+    /* ── INSIGHTS STRIP ── */
+    #insights-strip {
+      background: #fff;
+      border-bottom: 1px solid rgba(0,0,0,0.06);
+      padding: 13px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px 28px;
+      flex-wrap: wrap;
+    }
+    .is-label {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--mag);
+      white-space: nowrap;
+    }
+    .is-divider { color: rgba(0,0,0,0.15); font-size: 12px; }
+    .is-link {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink);
+      text-decoration: none;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 320px;
+    }
+    .is-link:hover { color: var(--mag); }
+    .is-arrow { color: var(--mag); font-style: normal; }
+    @media (max-width: 640px) {
+      #insights-strip { justify-content: flex-start; gap: 6px 16px; padding: 11px 20px; }
+      .is-link { max-width: calc(100vw - 80px); }
+      .is-divider { display: none; }
+    }
+
     /* ── LEADERSHIP ── */
     #leadership { background: var(--light-bg); padding: 140px 24px; }
     .leadership-wrap { max-width: 980px; margin: 0 auto; }
@@ -1042,6 +1080,16 @@
   </div>
 </section>
 
+<!-- INSIGHTS STRIP -->
+<div id="insights-strip">
+  <span class="is-label">Dernières</span>
+  <a href="insights/fellowship-application-guide.html" class="is-link">Comment rédiger une candidature à un fellowship qui sera acceptée (2026) <i class="is-arrow">→</i></a>
+  <span class="is-divider">·</span>
+  <a href="insights/remote-internship-singapore-asia.html" class="is-link">Comment trouver un stage à distance à Singapour ou en Asie (Guide étudiant 2026) <i class="is-arrow">→</i></a>
+  <span class="is-divider">·</span>
+  <a href="insights/how-to-find-a-remote-internship-abroad.html" class="is-link">Comment trouver un stage à distance à l'étranger — guide pour jeunes diplômés <i class="is-arrow">→</i></a>
+</div>
+
 <!-- WHAT WE DO -->
 <section id="what">
   <p class="kicker reveal">Notre Approche</p>
@@ -1188,6 +1236,18 @@
   <p class="kicker reveal">De Nos Analyses</p>
   <h2 class="reveal reveal-delay-1">Des Conseils Carrière<br />À Ne Pas Manquer.</h2>
   <div class="ip-grid">
+    <a href="insights/fellowship-application-guide.html" class="ip-card reveal">
+      <span class="ip-tag">Fellowship</span>
+      <h3>Comment rédiger une candidature à un fellowship qui sera acceptée (2026)</h3>
+      <p>Lettre de motivation, CV, recommandations, timing — et ce que les sélectionneurs évaluent vraiment lors des candidatures à un fellowship.</p>
+      <span class="ip-read">Lire l'article →</span>
+    </a>
+    <a href="insights/remote-internship-singapore-asia.html" class="ip-card reveal">
+      <span class="ip-tag">Carrière</span>
+      <h3>Comment trouver un stage à distance à Singapour ou en Asie (2026)</h3>
+      <p>Où chercher, comment postuler à froid, les attentes des employeurs, fuseaux horaires, rémunération et l'option fellowship MGN pour les étudiants internationaux.</p>
+      <span class="ip-read">Lire l'article →</span>
+    </a>
     <a href="insights/what-is-a-fellowship-program-and-how-to-apply.html" class="ip-card reveal">
       <span class="ip-tag">Fellowship</span>
       <h3>Qu'est-ce qu'un Programme Fellowship et Comment Postuler</h3>
@@ -1200,12 +1260,6 @@
       <p>Royaume-Uni, États-Unis, Canada, Allemagne et Pays-Bas — systèmes d'admission, équivalences de diplômes et ce qui différencie vraiment une candidature internationale.</p>
       <span class="ip-read">Lire l'article →</span>
     </a>
-    <a href="insights/how-to-write-an-english-cv-for-university.html" class="ip-card reveal">
-      <span class="ip-tag">Carrière</span>
-      <h3>Comment Rédiger un CV en Anglais pour des Candidatures Universitaires (2026)</h3>
-      <p>Les règles de format international, comment présenter vos diplômes en anglais et les erreurs les plus fréquentes des candidats non anglophones.</p>
-      <span class="ip-read">Lire l'article →</span>
-    </a>
     <a href="insights/what-employers-look-for-in-graduates.html" class="ip-card reveal">
       <span class="ip-tag">Carrière</span>
       <h3>Ce que les Employeurs Recherchent chez les Diplômés</h3>
@@ -1216,12 +1270,6 @@
       <span class="ip-tag">Carrière</span>
       <h3>Pourquoi les Jeunes Diplômés Peinent à Trouver un Emploi</h3>
       <p>Pourquoi un diplôme ne suffit plus et comment l'expérience professionnelle est devenue décisive.</p>
-      <span class="ip-read">Lire l'article →</span>
-    </a>
-    <a href="insights/how-to-get-a-reference-letter-before-university.html" class="ip-card reveal">
-      <span class="ip-tag">Carrière</span>
-      <h3>Comment Obtenir une Lettre de Recommandation Avant l'Université</h3>
-      <p>Qui peut la rédiger, ce qui distingue une lettre solide d'une lettre générique, et comment décrocher la référence qui fait la différence.</p>
       <span class="ip-read">Lire l'article →</span>
     </a>
   </div>

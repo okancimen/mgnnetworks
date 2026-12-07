@@ -248,6 +248,44 @@
     @media (max-width: 900px) { .ip-grid { grid-template-columns: repeat(2, 1fr); } }
     @media (max-width: 640px) { .ip-grid { grid-template-columns: 1fr; gap: 16px; } }
 
+    /* ── INSIGHTS STRIP ── */
+    #insights-strip {
+      background: #fff;
+      border-bottom: 1px solid rgba(0,0,0,0.06);
+      padding: 13px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px 28px;
+      flex-wrap: wrap;
+    }
+    .is-label {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--mag);
+      white-space: nowrap;
+    }
+    .is-divider { color: rgba(0,0,0,0.15); font-size: 12px; }
+    .is-link {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink);
+      text-decoration: none;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 320px;
+    }
+    .is-link:hover { color: var(--mag); }
+    .is-arrow { color: var(--mag); font-style: normal; }
+    @media (max-width: 640px) {
+      #insights-strip { justify-content: flex-start; gap: 6px 16px; padding: 11px 20px; }
+      .is-link { max-width: calc(100vw - 80px); }
+      .is-divider { display: none; }
+    }
+
     #leadership { background: var(--light-bg); padding: 140px 24px; }
     .leadership-wrap { max-width: 980px; margin: 0 auto; }
     .leadership-top { text-align: center; margin-bottom: 80px; }
@@ -341,6 +379,16 @@
   </div>
   <div class="hero-scroll-hint"><div class="scroll-mouse"></div></div>
 </section>
+
+<!-- INSIGHTS STRIP -->
+<div id="insights-strip">
+  <span class="is-label">Son Yazılar</span>
+  <a href="insights/fellowship-application-guide.html" class="is-link">Kabul edilen bir fellowship başvurusu nasıl yazılır (2026) <i class="is-arrow">→</i></a>
+  <span class="is-divider">·</span>
+  <a href="insights/remote-internship-singapore-asia.html" class="is-link">Singapur veya Asya'da uzaktan staj nasıl bulunur (2026 öğrenci rehberi) <i class="is-arrow">→</i></a>
+  <span class="is-divider">·</span>
+  <a href="insights/how-to-find-a-remote-internship-abroad.html" class="is-link">Yurt dışında uzaktan staj nasıl bulunur — lise mezunları için rehber <i class="is-arrow">→</i></a>
+</div>
 
 <section id="what">
   <p class="kicker reveal">Yaklaşımımız</p>
@@ -444,22 +492,22 @@
   <p class="kicker reveal">Görüşlerimizden</p>
   <h2 class="reveal reveal-delay-1">Okunmaya Değer<br />Kariyer Tavsiyeleri.</h2>
   <div class="ip-grid">
+    <a href="insights/fellowship-application-guide.html" class="ip-card reveal">
+      <span class="ip-tag">Burs</span>
+      <h3>Kabul Edilen Bir Fellowship Başvurusu Nasıl Yazılır (2026)</h3>
+      <p>Öne çıkan bir fellowship başvurusu yazmanın adım adım rehberi — kişisel ifade, CV uyarlaması, referans stratejisi, zamanlama ve seçicilerin gerçekte neye baktığı.</p>
+      <span class="ip-read">Makaleyi oku →</span>
+    </a>
+    <a href="insights/remote-internship-singapore-asia.html" class="ip-card reveal">
+      <span class="ip-tag">Kariyer</span>
+      <h3>Singapur veya Asya'da Uzaktan Staj Nasıl Bulunur (2026)</h3>
+      <p>Nerede aranır, soğuk başvuru nasıl yapılır, işverenler ne bekler, saat dilimleri, ödeme ve MGN fellowship seçeneği.</p>
+      <span class="ip-read">Makaleyi oku →</span>
+    </a>
     <a href="insights/what-is-a-fellowship-program-and-how-to-apply.html" class="ip-card reveal">
       <span class="ip-tag">Fellowship</span>
       <h3>Fellowship Programı Nedir ve Nasıl Başvurulur?</h3>
       <p>Fellowship programları: stajdan farkı, değerlendirme kriterleri ve öğrenciler ile yeni mezunlar için 8 adımlı başvuru rehberi.</p>
-      <span class="ip-read">Makaleyi oku →</span>
-    </a>
-    <a href="insights/how-to-apply-to-university-abroad.html" class="ip-card reveal">
-      <span class="ip-tag">Kariyer</span>
-      <h3>Yurt Dışı Üniversiteye Başvuru — Türk Aileler İçin Eksiksiz Rehber (2026)</h3>
-      <p>İngiltere, ABD ve Avrupa üniversitelerine başvuru süreçleri, Türk diploma eşdeğerlikleri ve başvuruyu gerçekten farklılaştıran unsurlar.</p>
-      <span class="ip-read">Makaleyi oku →</span>
-    </a>
-    <a href="insights/how-to-write-an-english-cv-for-university.html" class="ip-card reveal">
-      <span class="ip-tag">Kariyer</span>
-      <h3>Yurt Dışı Başvuru İçin İngilizce CV Nasıl Yazılır (2026)</h3>
-      <p>Türk eğitim bilgilerini İngilizce nasıl ifade edersiniz, YKS ve lise diplomasını İngilizce CV'ye nasıl eklersiniz, ve uluslararası başvurularda sık yapılan hatalar.</p>
       <span class="ip-read">Makaleyi oku →</span>
     </a>
   </div>

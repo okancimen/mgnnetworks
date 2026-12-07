@@ -248,6 +248,44 @@
     @media (max-width: 900px) { .ip-grid { grid-template-columns: repeat(2, 1fr); } }
     @media (max-width: 640px) { .ip-grid { grid-template-columns: 1fr; gap: 16px; } }
 
+    /* ── INSIGHTS STRIP ── */
+    #insights-strip {
+      background: #fff;
+      border-bottom: 1px solid rgba(0,0,0,0.06);
+      padding: 13px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px 28px;
+      flex-wrap: wrap;
+    }
+    .is-label {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--mag);
+      white-space: nowrap;
+    }
+    .is-divider { color: rgba(0,0,0,0.15); font-size: 12px; }
+    .is-link {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink);
+      text-decoration: none;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 320px;
+    }
+    .is-link:hover { color: var(--mag); }
+    .is-arrow { color: var(--mag); font-style: normal; }
+    @media (max-width: 640px) {
+      #insights-strip { justify-content: flex-start; gap: 6px 16px; padding: 11px 20px; }
+      .is-link { max-width: calc(100vw - 80px); }
+      .is-divider { display: none; }
+    }
+
     #leadership { background: var(--light-bg); padding: 140px 24px; }
     .leadership-wrap { max-width: 980px; margin: 0 auto; }
     .leadership-top { text-align: center; margin-bottom: 80px; }
@@ -341,6 +379,16 @@
   </div>
   <div class="hero-scroll-hint"><div class="scroll-mouse"></div></div>
 </section>
+
+<!-- INSIGHTS STRIP -->
+<div id="insights-strip">
+  <span class="is-label">Последнее</span>
+  <a href="insights/fellowship-application-guide.html" class="is-link">Как написать заявку на стипендию, которую примут (2026) <i class="is-arrow">→</i></a>
+  <span class="is-divider">·</span>
+  <a href="insights/remote-internship-singapore-asia.html" class="is-link">Как найти удалённую стажировку в Сингапуре или Азии (руководство для студентов 2026) <i class="is-arrow">→</i></a>
+  <span class="is-divider">·</span>
+  <a href="insights/how-to-find-a-remote-internship-abroad.html" class="is-link">Как найти удалённую стажировку за рубежом — руководство для выпускников школы <i class="is-arrow">→</i></a>
+</div>
 
 <section id="what">
   <p class="kicker reveal">Наш подход</p>
@@ -444,6 +492,18 @@
   <p class="kicker reveal">Из наших материалов</p>
   <h2 class="reveal reveal-delay-1">Карьерные советы,<br />достойные прочтения.</h2>
   <div class="ip-grid">
+    <a href="insights/fellowship-application-guide.html" class="ip-card reveal">
+      <span class="ip-tag">Стипендия</span>
+      <h3>Как написать заявку на стипендию, которую примут (2026)</h3>
+      <p>Личное заявление, адаптация CV, стратегия рекомендаций, сроки — и что оценивают отборщики на самом деле.</p>
+      <span class="ip-read">Читать статью →</span>
+    </a>
+    <a href="insights/remote-internship-singapore-asia.html" class="ip-card reveal">
+      <span class="ip-tag">Карьера</span>
+      <h3>Как найти удалённую стажировку в Сингапуре или Азии (2026)</h3>
+      <p>Где искать, как делать холодные обращения, что ожидают работодатели, часовые пояса, оплата и возможность fellowship MGN.</p>
+      <span class="ip-read">Читать статью →</span>
+    </a>
     <a href="insights/what-is-a-fellowship-program-and-how-to-apply.html" class="ip-card reveal">
       <span class="ip-tag">Fellowship</span>
       <h3>Что такое программа Fellowship и как подать заявку?</h3>
@@ -456,12 +516,6 @@
       <p>Великобритания, США, Канада, Германия и Нидерланды — системы приёма, эквивалентность квалификаций и что реально отличает международную заявку.</p>
       <span class="ip-read">Читать статью →</span>
     </a>
-    <a href="insights/how-to-write-an-english-cv-for-university.html" class="ip-card reveal">
-      <span class="ip-tag">Карьера</span>
-      <h3>Как написать резюме на английском для поступления в университет (2026)</h3>
-      <p>Международные стандарты формата, как представить ваши квалификации на английском и самые распространённые ошибки нерусскоязычных абитуриентов.</p>
-      <span class="ip-read">Читать статью →</span>
-    </a>
     <a href="insights/what-employers-look-for-in-graduates.html" class="ip-card reveal">
       <span class="ip-tag">Карьера</span>
       <h3>Что работодатели ищут в выпускниках</h3>
@@ -472,12 +526,6 @@
       <span class="ip-tag">Карьера</span>
       <h3>Почему молодые специалисты с трудом находят работу</h3>
       <p>Почему диплома больше недостаточно и как опыт работы стал решающим фактором найма.</p>
-      <span class="ip-read">Читать статью →</span>
-    </a>
-    <a href="insights/how-to-get-a-reference-letter-before-university.html" class="ip-card reveal">
-      <span class="ip-tag">Карьера</span>
-      <h3>Как получить рекомендательное письмо до поступления в университет</h3>
-      <p>Кто может написать его, что делает письмо сильным, и как получить рекомендацию, которая даёт преимущество.</p>
       <span class="ip-read">Читать статью →</span>
     </a>
   </div>

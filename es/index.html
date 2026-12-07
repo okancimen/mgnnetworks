@@ -712,6 +712,44 @@
     @media (max-width: 900px) { .ip-grid { grid-template-columns: repeat(2, 1fr); } }
     @media (max-width: 640px) { .ip-grid { grid-template-columns: 1fr; gap: 16px; } }
 
+    /* ── INSIGHTS STRIP ── */
+    #insights-strip {
+      background: #fff;
+      border-bottom: 1px solid rgba(0,0,0,0.06);
+      padding: 13px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px 28px;
+      flex-wrap: wrap;
+    }
+    .is-label {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--mag);
+      white-space: nowrap;
+    }
+    .is-divider { color: rgba(0,0,0,0.15); font-size: 12px; }
+    .is-link {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink);
+      text-decoration: none;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 320px;
+    }
+    .is-link:hover { color: var(--mag); }
+    .is-arrow { color: var(--mag); font-style: normal; }
+    @media (max-width: 640px) {
+      #insights-strip { justify-content: flex-start; gap: 6px 16px; padding: 11px 20px; }
+      .is-link { max-width: calc(100vw - 80px); }
+      .is-divider { display: none; }
+    }
+
     /* ── LEADERSHIP ── */
     #leadership {
       background: var(--light-bg);
@@ -1234,6 +1272,16 @@
   </div>
 </section>
 
+<!-- INSIGHTS STRIP -->
+<div id="insights-strip">
+  <span class="is-label">Últimas</span>
+  <a href="insights/fellowship-application-guide.html" class="is-link">Cómo redactar una solicitud de fellowship que sea aceptada (2026) <i class="is-arrow">→</i></a>
+  <span class="is-divider">·</span>
+  <a href="insights/remote-internship-singapore-asia.html" class="is-link">Cómo encontrar una pasantía remota en Singapur o Asia (guía para estudiantes 2026) <i class="is-arrow">→</i></a>
+  <span class="is-divider">·</span>
+  <a href="insights/how-to-find-a-remote-internship-abroad.html" class="is-link">Cómo encontrar una pasantía remota en el extranjero — guía para recién graduados <i class="is-arrow">→</i></a>
+</div>
+
 <!-- WHAT WE DO -->
 <section id="what">
   <p class="kicker reveal">Nuestro Enfoque</p>
@@ -1380,6 +1428,18 @@
   <p class="kicker reveal">De Nuestros Artículos</p>
   <h2 class="reveal reveal-delay-1">Consejos de Carrera<br />Que Vale la Pena Leer.</h2>
   <div class="ip-grid">
+    <a href="insights/fellowship-application-guide.html" class="ip-card reveal">
+      <span class="ip-tag">Fellowship</span>
+      <h3>Cómo Redactar una Solicitud de Fellowship que sea Aceptada (2026)</h3>
+      <p>Guía paso a paso para escribir una solicitud que destaque: declaración personal, CV, estrategia de referencias, timing y qué evalúan realmente los seleccionadores.</p>
+      <span class="ip-read">Leer artículo →</span>
+    </a>
+    <a href="insights/remote-internship-singapore-asia.html" class="ip-card reveal">
+      <span class="ip-tag">Carrera</span>
+      <h3>Cómo Encontrar una Pasantía Remota en Singapur o Asia (2026)</h3>
+      <p>Dónde buscar, cómo postularse en frío, qué esperan los empleadores, zonas horarias, pagos y la opción fellowship de MGN para estudiantes internacionales.</p>
+      <span class="ip-read">Leer artículo →</span>
+    </a>
     <a href="insights/what-is-a-fellowship-program-and-how-to-apply.html" class="ip-card reveal">
       <span class="ip-tag">Fellowship</span>
       <h3>Qué Es un Programa Fellowship y Cómo Solicitar</h3>
@@ -1392,12 +1452,6 @@
       <p>Reino Unido, EE. UU., Canadá, Alemania y Países Bajos — sistemas de admisión, equivalencias de calificaciones y qué marca realmente la diferencia.</p>
       <span class="ip-read">Leer artículo →</span>
     </a>
-    <a href="insights/how-to-write-an-english-cv-for-university.html" class="ip-card reveal">
-      <span class="ip-tag">Carrera</span>
-      <h3>Cómo Escribir un CV en Inglés para Solicitudes Universitarias (2026)</h3>
-      <p>Las normas de formato internacional, cómo presentar tus títulos en inglés y los errores más comunes de los hablantes no nativos.</p>
-      <span class="ip-read">Leer artículo →</span>
-    </a>
     <a href="insights/what-employers-look-for-in-graduates.html" class="ip-card reveal">
       <span class="ip-tag">Carrera</span>
       <h3>Qué Buscan los Empleadores en los Graduados</h3>
@@ -1408,12 +1462,6 @@
       <span class="ip-tag">Carrera</span>
       <h3>Por Qué los Recién Graduados Luchan para Encontrar Trabajo</h3>
       <p>Por qué un título ya no es suficiente y cómo la experiencia laboral marca la diferencia en la contratación.</p>
-      <span class="ip-read">Leer artículo →</span>
-    </a>
-    <a href="insights/how-to-get-a-reference-letter-before-university.html" class="ip-card reveal">
-      <span class="ip-tag">Carrera</span>
-      <h3>Cómo Conseguir una Carta de Recomendación Antes de la Universidad</h3>
-      <p>Quién puede escribirla, qué separa una carta sólida de una genérica, y cómo conseguir la referencia profesional que marca la diferencia.</p>
       <span class="ip-read">Leer artículo →</span>
     </a>
   </div>
