@@ -659,6 +659,7 @@
         if (empty) ok = false;
       });
       if (!ok) return;
+      gtag('event', 'step_1_complete', { form_id: 'fellowship_application' });
       s1.style.display = 'none';
       document.getElementById('step-2').style.display = 'block';
       document.getElementById('step-text').textContent = 'Шаг 2 из 2';

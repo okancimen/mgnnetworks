@@ -24,7 +24,7 @@
   <link rel="icon" type="image/png" href="/logo.png" />
   <link rel="preload" as="image" href="/logo.png" fetchpriority="high" />
   <title>ماغينتا نيتووركس — زمالة المسيرة المهنية العالمية | سنغافورة</title>
-  <meta name="description" content="تمنح زمالة المسيرة المهنية العالمية الطلاب من 14 إلى 22 عامًا خبرة عمل حقيقية في شركة تقنية — مع مشرف بالاسم ومهام فعلية وخطاب مرجعي قابل للتحقق." />
+  <meta name="description" content="برنامج تدريب وخبرة عمل دولية للطلاب من 14 إلى 22 عامًا — زمالة مهنية مهيكلة في شركة تقنية بسنغافورة، مع مشرف مخصص ومهام فعلية وخطاب توصية موقّع." />
   <meta name="robots" content="index, follow" />
   <meta property="og:title" content="ماغينتا نيتووركس — مجموعة التكنولوجيا والمواهب | سنغافورة" />
   <meta property="og:description" content="مجموعة تكنولوجية سنغافورية تبني منصات رقمية، وتنشر كبار المستشارين على المستوى العالمي، وتطوّر المواهب الشابة عبر زمالة المسيرة المهنية العالمية." />
@@ -1185,6 +1185,42 @@
       .verify-form { flex-direction: column; align-items: stretch; }
       .verify-input, .verify-btn { width: 100%; text-align: center; }
     }
+    #insights-strip {
+      background: #fff;
+      border-bottom: 1px solid rgba(0,0,0,0.06);
+      padding: 13px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px 28px;
+      flex-wrap: wrap;
+    }
+    .is-label {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--mag);
+      white-space: nowrap;
+    }
+    .is-divider { color: rgba(0,0,0,0.15); font-size: 12px; }
+    .is-link {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink);
+      text-decoration: none;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 320px;
+    }
+    .is-link:hover { color: var(--mag); }
+    .is-arrow { color: var(--mag); font-style: normal; }
+    @media (max-width: 640px) {
+      #insights-strip { justify-content: flex-start; gap: 6px 16px; padding: 11px 20px; }
+      .is-link { max-width: calc(100vw - 80px); }
+      .is-divider { display: none; }
+    }
   </style>
 </head>
 <body>
@@ -1215,6 +1251,15 @@
     <div class="scroll-mouse"></div>
   </div>
 </section>
+
+<div id="insights-strip">
+  <span class="is-label">الأحدث</span>
+  <a href="insights/remote-internships-for-students.html" class="is-link">التدريب عن بُعد للطلاب — كيف تجد وتتقدم وتنجح <i class="is-arrow">←</i></a>
+  <span class="is-divider">·</span>
+  <a href="insights/why-fresh-graduates-struggle-finding-jobs.html" class="is-link">لماذا يعاني الخريجون الجدد في إيجاد عمل — وما الحل الفعلي <i class="is-arrow">←</i></a>
+  <span class="is-divider">·</span>
+  <a href="insights/what-is-a-fellowship-program-and-how-to-apply.html" class="is-link">ما هو برنامج الزمالة وكيف تتقدم له؟ <i class="is-arrow">←</i></a>
+</div>
 
 <!-- WHAT WE DO -->
 <section id="what">
