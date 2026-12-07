@@ -22,6 +22,8 @@
 
 ## Makaleler
 
+- [Kabul Edilen Bir Fellowship Başvurusu Nasıl Yazılır (2026)](https://mgnnetworks.com/tr/insights/fellowship-application-guide.html): Fellowship başvurularının en yaygın red gerekçesi genel motivasyon mektuplarıdır. Her güçlü başvurunun yanıtlaması gereken 3 soru: Neden bu program özelinde? Ne katkı sağlayacaksınız? Ne elde etmek istiyorsunuz? Referans taleplerini son başvuru tarihinden 4 hafta önce gönderin. Tam içerik için: llms-full-tr.txt
+- [Singapur veya Asya'da Uzaktan Staj Nasıl Bulunur (2026 Öğrenci Rehberi)](https://mgnnetworks.com/tr/insights/remote-internship-singapore-asia.html): Singapur teknoloji şirketlerinde uzaktan staj için platform rehberi (LinkedIn, Glints, Tech in Asia), soğuk e-posta yapısı, UTC+8 saat dilimi ve Türkiye çakışması (15:00 Türkiye saati = 09:00 SGT), Wise/Payoneer ile ödeme. Tam içerik için: llms-full-tr.txt
 - [Yarı Zamanlı Çalışmanın Faydaları: Öğrenciler İçin 10 Neden](https://mgnnetworks.com/tr/insights/10-benefits-of-part-time-work-for-students.html): Öğrenin: yarı zamanlı çalışma, zaman yönetimini, gerçek becerileri ve daha güçlü bir CV'yi geliştirir. İşte öğrenciler için en değerli 10 fayda — ve erken
 - [Öğrenciye Uygun En İyi Part-Time İşler (2026)](https://mgnnetworks.com/tr/insights/best-part-time-jobs-for-students.html): Öğrenin: 2026'da öğrenciler için en pratik yarı zamanlı işler — öğrenme değeri, esneklik ve gelecekteki işverenlere ne anlattıklarına göre sıralandı.
 - [Lise Öğrencileri İçin İş Deneyimi Önemli mi? OECD](https://mgnnetworks.com/tr/insights/does-work-experience-matter-for-teenagers.html): Öğrenin: i̇ş deneyimi olan gençler daha fazla kazanıyor, işsiz kalma olasılıkları daha düşük. OECD araştırması ve ebeveynlerin bilmesi gerekenleri

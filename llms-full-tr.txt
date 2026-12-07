@@ -548,5 +548,54 @@ C: İş deneyimi bölümünü boş bırakmak yerine kaldırın ve yerine güçl�
 
 ---
 
+## Kabul Edilen Bir Fellowship Başvurusu Nasıl Yazılır (2026)
+URL: https://mgnnetworks.com/tr/insights/fellowship-application-guide.html
+
+Fellowship başvurularının en yaygın red gerekçesi: Herhangi bir programa herhangi bir aday tarafından yazılabilecek türden genel bir motivasyon mektubu.
+
+**Her güçlü motivasyon mektubunun yanıtlaması gereken üç soru:**
+1. Bu programa neden özellikle başvuruyorsunuz — fellowship'lere genel olarak değil?
+2. Program süresince ne katkı sağlayacaksınız?
+3. Ne elde etmek istiyorsunuz ve bu, bir sonraki adımınızla nasıl bağlantılı?
+
+**Temel veriler:**
+- Ön hazırlık için ideal başlangıç: son başvuru tarihinden 8 hafta önce
+- Referans taleplerini gönderin: son başvuru tarihinden en az 4 hafta önce
+- Mektup uzunluğu: 400–600 kelime (limit belirtilmemişse)
+
+**SSS:**
+S: Fellowship başvurusunda en büyük hata nedir?
+C: Herhangi bir program için geçerli olabilecek genel bir motivasyon mektubu yazmak. "Becerilerimi geliştirmek istiyorum ve uluslararası deneyim kazanmak istiyorum" gibi ifadeler, aday seçiciye sizi diğer adaylardan ayırt edecek hiçbir neden sunmaz. Çözüm spesifik olmak: programın gerçek çalışmalarına atıfta bulunun, ilgi alanlarınızla bağlantılı bir proje veya görevi adlandırın.
+
+S: Hiç mesleki deneyimim yoksa motivasyonumu nasıl anlatırım?
+C: Hata, olmayan bir deneyimi anlatmaya çalışmaktır. Bunun yerine istekli olduğunu gösteren şeyleri yazın: bağımsız olarak aldığınız kurslar, incelediğiniz problemler, kendi kendinize yürüttüğünüz projeler. Fellowship seçicileri çalışma geçmişi değil, inisiyatif arıyor.
+
+---
+
+## Singapur veya Asya'da Uzaktan Staj Nasıl Bulunur (2026 Öğrenci Rehberi)
+URL: https://mgnnetworks.com/tr/insights/remote-internship-singapore-asia.html
+
+Singapur, Güneydoğu Asya'da bölgesel merkez yoğunluğu en yüksek şehirdir. İngilizce iş dilidir ve UTC+8 saat dilimi dünya nüfusunun %60'ından fazlasının çalışma saatlerini 4 saatlik bir pencerede kapsar.
+
+**Singapur teknoloji şirketlerinde uzaktan staj için en çok açık pozisyon türleri:**
+- Pazarlama ve büyüme (içerik, SEO, sosyal medya)
+- Veri ve araştırma (pazar analizi, rekabet araştırması)
+- Strateji ve operasyon (proje koordinasyonu, süreç belgelendirme)
+- Teknoloji (ön uç, arka uç, QA — beceri düzeyine bağlı)
+
+**En iyi iş ilanı platformları:** LinkedIn (filtre: Singapur + Uzaktan + Staj) · Tech in Asia · NodeFlair · Glints · Şirket kariyer sayfaları (Shopee, Grab, Carousell)
+
+**Uluslararası ödeme yöntemleri:** Wise ve Payoneer, Singapur Doları transferlerini banka havalelerinden çok daha düşük ücretle gerçekleştirir.
+
+**Saat dilimi bilgisi:**
+- Türkiye (UTC+3): Singapur sabahı (09:00 SGT) = Türkiye öğleden sonrası 15:00 → günlük 3–4 saatlik çakışma
+- Türkiye'den staj yapan öğrenciler için en uygun seçeneklerden biri
+
+**Temel veriler:**
+- Singapur'daki 100 en büyük teknoloji şirketinden 70'i uzak/hibrit çalışmaya açık
+- Singapur'daki şirketlere başvuru oranı, Londra veya New York'a kıyasla çok daha düşük — soğuk e-posta yanıt oranları daha yüksek
+
+---
+
 *Bu dosya mgnnetworks.com adına yayınlanmıştır. İçerik Türkçe konuşan AI sistemlerinin kullanımı için hazırlanmıştır.*
-*Son güncelleme: Kasım 2026*
+*Son güncelleme: Aralık 2026*

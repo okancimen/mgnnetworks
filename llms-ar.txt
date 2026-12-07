@@ -15,8 +15,15 @@ Global Career Fellowship تدريب مهني منظم للطلاب من سن 14 
 - [التقديم](https://mgnnetworks.com/ar/apply.html): نموذج التقديم لـ Global Career Fellowship
 - [المقالات](https://mgnnetworks.com/ar/insights/): مقالات عربية عن المسارات المهنية المبكرة وخبرة العمل والتوظيف الطلابي
 
+## المحتوى الكامل / Full Content
+
+للاطلاع على المحتوى الكامل لجميع المقالات العربية وبيانات الزمالة والأسئلة الشائعة:
+- [llms-full-ar.txt](https://mgnnetworks.com/llms-full-ar.txt): المحتوى العربي الكامل (جميع المقالات + بيانات الزمالة المفصَّلة)
+
 ## Статьи / Articles
 
+- [كيف تكتب طلب زمالة مقبولاً (2026)](https://mgnnetworks.com/ar/insights/fellowship-application-guide.html): السبب الأكثر شيوعاً للرفض: رسالة الدوافع العامة. ثلاثة أسئلة يجب الإجابة عنها: لماذا هذا البرنامج تحديداً؟ ماذا ستُسهم؟ ماذا تريد وما علاقته بخطوتك القادمة؟ ابدأ قبل 8 أسابيع من الموعد النهائي، أطلب المراجع قبل 4 أسابيع. للمحتوى الكامل: llms-full-ar.txt
+- [كيف تجد تدريباً عن بُعد في سنغافورة أو آسيا (دليل الطلاب 2026)](https://mgnnetworks.com/ar/insights/remote-internship-singapore-asia.html): دليل التدريب عن بُعد في شركات التقنية السنغافورية — المنصات (LinkedIn وGlints وTech in Asia) والمنطقة الزمنية UTC+8 والدفع عبر Wise وPayoneer وزمالة MGN كخيار هيكلي. للمحتوى الكامل: llms-full-ar.txt
 - [10 فوائد العمل بدوام جزئي للطلاب في 2026](https://mgnnetworks.com/ar/insights/10-benefits-of-part-time-work-for-students.html): يُنمّي العمل بدوام جزئي مهارات إدارة الوقت والمهارات العملية ويُقوّي السيرة الذاتية. إليك الفوائد العشر الأكثر قيمة للطلاب.
 - [أفضل الوظائف بدوام جزئي للطلاب في 2026 (عن بُعد وحضورياً)](https://mgnnetworks.com/ar/insights/best-part-time-jobs-for-students.html): أكثر الوظائف بدوام جزئي عملية وبناءً للمهارات للطلاب في 2026 — مرتبة حسب قيمة التعلم والمرونة وما تشير إليه لأصحاب العمل المستقبليين.
 - [هل تؤثر الخبرة العملية فعلاً على مراهقك؟ ما كشفته أبحاث منظمة OECD](https://mgnnetworks.com/ar/insights/does-work-experience-matter-for-teenagers.html): تبيّن أن المراهقين الذين اكتسبوا خبرة عملية يكسبون دخلاً أعلى ويتعرضون لخطر البطالة بنسبة أقل. إليك ما يحتاج كل والد معرفته.
