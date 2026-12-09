@@ -52,18 +52,21 @@
   AddOutputFilterByType DEFLATE image/svg+xml font/woff2 text/plain
 </IfModule>
 
-# Redirect index.html to clean URLs (fixes duplicate URLs in analytics)
+# Canonical host + root redirect
 <IfModule mod_rewrite.c>
   RewriteEngine On
 
-  # Force https + non-www (handles all four variants in one hop)
+  # 1. Root URL (all protocol/www variants) → canonical /en/ in one hop
+  #    Must come before the https+non-www rule so http://example.com/ hits /en/ directly
+  RewriteRule ^$ https://mgnnetworks.com/en/ [R=301,L]
+  RewriteRule ^index\.html$ https://mgnnetworks.com/en/ [R=301,L]
+
+  # 2. Force https + non-www for all other paths (handles remaining 3 variants in one hop)
   RewriteCond %{HTTPS} off [OR]
   RewriteCond %{HTTP_HOST} ^www\. [NC]
   RewriteRule ^ https://mgnnetworks.com%{REQUEST_URI} [R=301,L]
 
-  # Locale homepages: /en/index.html -> /en/
+  # 3. Clean URLs: strip trailing index.html from locale pages
   RewriteRule ^(en|es|fr|tr|cn|ar|ru)/index\.html$ /$1/ [R=301,L]
-
-  # Insights hubs: /en/insights/index.html -> /en/insights/
   RewriteRule ^(en|es|fr|tr|cn|ar|ru)/insights/index\.html$ /$1/insights/ [R=301,L]
 </IfModule>
