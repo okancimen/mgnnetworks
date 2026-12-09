@@ -1,3 +1,21 @@
+# Ensure robots.txt and sitemaps are always accessible to crawlers (bypass WAF/rate rules)
+<Files "robots.txt">
+  <IfModule mod_headers.c>
+    Header set Content-Type "text/plain; charset=UTF-8"
+    Header set X-Robots-Tag "noindex"
+  </IfModule>
+  Require all granted
+</Files>
+
+<FilesMatch "^sitemap.*\.xml$">
+  <IfModule mod_headers.c>
+    Header set Content-Type "application/xml; charset=UTF-8"
+    Header set X-Robots-Tag "noindex"
+    Header set Cache-Control "public, max-age=3600"
+  </IfModule>
+  Require all granted
+</FilesMatch>
+
 # Cache static assets for 1 year
 # HTML is intentionally uncached so updates propagate immediately
 <IfModule mod_expires.c>

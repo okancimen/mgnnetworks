@@ -4,6 +4,15 @@ Disallow: /verify/
 Disallow: /*/verify/
 Disallow: /letters/
 
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
 User-agent: GPTBot
 Allow: /
 Disallow: /verify/
