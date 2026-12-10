@@ -23,10 +23,21 @@ const { GoogleAuth } = require('google-auth-library');
 const fs = require('fs');
 const path = require('path');
 
-const SITEMAP       = path.resolve(__dirname, '../sitemap.xml');
+const SITEMAP_INDEX = path.resolve(__dirname, '../sitemap.xml');
 const SUBMITTED_TXT = path.resolve(__dirname, 'submitted.txt');
 const API           = 'https://indexing.googleapis.com/v3/urlNotifications:publish';
 const DELAY_MS      = 1000; // 1 req/s — stay well inside quota
+
+function readLocalSitemap(xmlPath) {
+  const xml = fs.readFileSync(xmlPath, 'utf8');
+  return [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1].trim());
+}
+
+function resolveLocalPath(url) {
+  // Convert https://mgnnetworks.com/sitemap-tr.xml → ../sitemap-tr.xml
+  const name = url.replace(/^https?:\/\/[^/]+\//, '');
+  return path.resolve(__dirname, '..', name);
+}
 
 async function main() {
   const dryRun    = process.argv.includes('--dry-run');
@@ -40,8 +51,19 @@ async function main() {
       : []
   );
 
-  const xml = fs.readFileSync(SITEMAP, 'utf8');
-  const all = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1].trim());
+  // Expand sitemap index → collect all page URLs from per-locale sitemaps
+  const indexUrls = readLocalSitemap(SITEMAP_INDEX);
+  const isSitemapIndex = indexUrls.some(u => u.match(/sitemap[^/]*\.xml$/));
+  let all;
+  if (isSitemapIndex) {
+    all = indexUrls.flatMap(u => {
+      const local = resolveLocalPath(u);
+      return fs.existsSync(local) ? readLocalSitemap(local) : [];
+    });
+  } else {
+    all = indexUrls;
+  }
+
   const filtered = locale ? all.filter(u => u.includes(`/${locale}/`)) : all;
   const urls = filtered.filter(u => !submitted.has(u));
 
