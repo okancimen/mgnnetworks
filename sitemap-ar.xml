@@ -377,4 +377,19 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mgnnetworks.com/en/insights/remote-internship-singapore-asia.html"/>
   </url>
 
+  <url>
+    <loc>https://mgnnetworks.com/ar/insights/internship-in-the-age-of-ai.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://mgnnetworks.com/en/insights/internship-in-the-age-of-ai.html"/>
+    <xhtml:link rel="alternate" hreflang="es"        href="https://mgnnetworks.com/es/insights/internship-in-the-age-of-ai.html"/>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://mgnnetworks.com/fr/insights/internship-in-the-age-of-ai.html"/>
+    <xhtml:link rel="alternate" hreflang="tr"        href="https://mgnnetworks.com/tr/insights/internship-in-the-age-of-ai.html"/>
+    <xhtml:link rel="alternate" hreflang="zh"        href="https://mgnnetworks.com/cn/insights/internship-in-the-age-of-ai.html"/>
+    <xhtml:link rel="alternate" hreflang="ar"        href="https://mgnnetworks.com/ar/insights/internship-in-the-age-of-ai.html"/>
+    <xhtml:link rel="alternate" hreflang="ru"        href="https://mgnnetworks.com/ru/insights/internship-in-the-age-of-ai.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mgnnetworks.com/en/insights/internship-in-the-age-of-ai.html"/>
+  </url>
+
 </urlset>
