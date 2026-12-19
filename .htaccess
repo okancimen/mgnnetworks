@@ -69,4 +69,7 @@
   # 3. Clean URLs: strip trailing index.html from locale pages
   RewriteRule ^(en|es|fr|tr|cn|ar|ru)/index\.html$ /$1/ [R=301,L]
   RewriteRule ^(en|es|fr|tr|cn|ar|ru)/insights/index\.html$ /$1/insights/ [R=301,L]
+
+  # 4. 410 Gone for stale paths from previous site — removes from Google index
+  RewriteRule ^(industries|contact|success)/?$ - [G,L]
 </IfModule>
