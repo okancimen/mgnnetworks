@@ -631,3 +631,62 @@ A: English is the working language for all Singapore-based roles in technology, 
 
 Q: Can I do a Singapore remote internship if I'm based outside Asia?
 A: Yes — the majority of Singapore remote internships are open to applicants anywhere in the world. The key practical issue is time zone overlap: UTC+8 (SGT) means 9am Singapore = 6:30am India, 3am Kenya, 11pm previous day in London. Most remote roles ask for 2–4 hours of overlap per day, which is achievable from most regions. Payment via Wise or Payoneer eliminates the need for a Singapore bank account.
+
+---
+
+## Internship in the Age of AI — Why It Matters More Than Ever
+URL: https://mgnnetworks.com/en/insights/internship-in-the-age-of-ai.html
+
+This article argues that AI automation is making structured internships more valuable, not less — because AI displaces the routine volume tasks interns once spent most of their time on (research synthesis, formatting, drafting), leaving the judgment-based work that actually transfers to a career. The piece addresses the misconception that AI tools will make early work experience irrelevant, and shows why employers at AI-integrated organisations are reporting higher standards for interns, not lower demand.
+
+**Key data points:**
+- 41% of employers plan to reduce headcount in some roles due to AI automation (WEF Future of Jobs 2025)
+- 170 million new roles projected globally by 2030 as AI creates new categories of work (WEF)
+- AI-related internship listings grew 7× faster than any other category (LinkedIn, 2024–2025)
+- Companies that once needed 5 interns for administrative throughput now need 2 — but those 2 do higher-value judgment work
+
+**Section summaries:**
+
+**1. What AI Is Actually Changing at Entry Level**
+AI is not replacing professionals wholesale — it is replacing tasks concentrated at the bottom of the job ladder: drafting routine emails, summarising research papers, compiling competitor data, formatting reports, transcribing meeting notes. GPT-4-class models produce credible drafts of these in seconds. The structural result: volume tasks shrink, judgment tasks expand and become the primary intern workload.
+
+**2. The Counterintuitive Case for Internships**
+If AI handles routine tasks, the work remaining in an internship is exactly the work that always mattered: client calls, stakeholder presentations, strategic analysis, cross-team collaboration. The internship becomes denser in high-signal experience. Employers who have integrated AI report higher standards for the candidates they hire — they want people who can work alongside AI, direct it effectively, and exercise professional judgment. Supply-side effect: fewer students pursue structured internships (believing AI makes them irrelevant), so candidates who do complete them and earn verifiable references differentiate further.
+
+**3. What AI Cannot Replace — and Why It Matters for Hiring**
+Four things AI structurally cannot do:
+- Contextual judgment under incomplete information — decisions based on team dynamics, client risk appetite, unwritten industry rules
+- Accountability and professional trust — a named person stood behind real work; the reference letter represents this accountability
+- Genuine communication and negotiation — reading people, adapting in real time, navigating disagreement, building credibility with specific individuals
+- Initiative and problem framing — AI responds to prompts; it does not notice broken processes or frame problems to move people to act
+
+**4. New AI-Specific Internship Roles Emerging Now**
+Four growing role categories that did not exist before 2023:
+- AI trainer and data annotator: reviewing model outputs, labelling data, flagging errors (no technical degree required)
+- Prompt engineer and AI workflow designer: designing prompts and quality checks for enterprise AI deployments (marketing, consulting, legal tech)
+- AI content reviewer and trust & safety analyst: reviewing AI-generated content for accuracy, compliance, appropriateness
+- AI-assisted research analyst: using AI as a force multiplier for information gathering while applying human synthesis and judgment
+
+**5. AI Tools Every Intern Needs to Know in 2026**
+Baseline expectations for knowledge-work internships:
+- Large language models (ChatGPT, Claude, Gemini): comfort with outputs, understanding of hallucination and bias risks, ability to verify and take professional responsibility for AI output
+- AI-assisted productivity tools: Microsoft Copilot, Google Workspace AI features embedded in existing tools
+- Data and automation tools: Python basics, SQL fundamentals, or no-code alternatives (Zapier, Make)
+- Visual and content AI: Midjourney, Canva AI, Adobe Firefly for visual roles
+Key distinction: employers value not just ability to use AI but ability to audit and verify its output — the intern who can get useful output from an LLM and verify it is significantly more valuable than one who uses it uncritically.
+
+**6. How to Get an Internship That Builds AI-Era Skills**
+Target structured programmes over unstructured ones — the AI era amplifies the value of supervised, deliverable-based work. Priority: placements where you direct AI tools to produce real outputs for real clients, with a named supervisor who can attest to judgment quality, not just task completion.
+
+**7. What Employers Are Actually Looking For Now**
+The employer screening criteria that have shifted since 2023:
+- AI fluency as a baseline (not a differentiator): comfort with LLMs and productivity AI is now expected, not impressive
+- Output quality over effort signals: how polished and professional is the deliverable, regardless of how it was produced
+- Judgment indicators: what edits did you make to AI output, what did you catch, what decisions did you make that the AI could not
+- Verifiable professional experience: structured internship or fellowship with a named supervisor who can be contacted — not virtual programmes, certificate courses, or AI-generated portfolios
+
+**FAQ items included:**
+- "Will AI replace interns?" — No; AI replaces tasks, not the judgment and professional network built through structured experience
+- "Do employers care if I used AI for my internship work?" — Yes they care about output quality and your ability to verify it; they do not care about effort signals
+- "What AI skills should I develop before applying for internships?" — LLM fluency, Python basics or no-code tools, understanding of AI limitations and verification
+- "Are there internships specifically in AI?" — Yes: AI trainer, prompt engineer, trust & safety analyst, AI-assisted research roles are growing fastest
