@@ -367,28 +367,35 @@ C: Rol ve kurum hakkında düşündüğünüzü gösteren sorular sorun. İyi se
 
 ---
 
-## Staj Nedir ve Öğrenci Olarak Nasıl Staj Bulunur?
+## Staj Nedir? Anlamı, Süresi, Ücreti ve Nasıl Bulunur? (2026)
 URL: https://mgnnetworks.com/tr/insights/what-is-an-internship-and-how-to-get-one.html
 
-Staj, öğrencilerin profesyonel denetim altında gerçek projelere katkıda bulunduğu, belirli süreli ve yapılandırılmış bir iş yerleşimidir. Staj almak için önceden deneyim gerekmez. Türkiye'de zorunlu staj 30–60 iş günü arasında değişiyor; kariyer.net, yenibiris.com ve stajbul.com en yaygın platformlar.
-
-**Temel veriler:**
-- 4–6 hafta (anlamlı çıktı için minimum staj süresi)
-- 30–60 iş günü (Türkiye'de zorunlu staj)
-- 14 yaş (MGN Global Career Fellowship için minimum yaş)
+Staj, bir öğrencinin veya yeni mezunun işi uygulamada öğrenmek için bir kurumda gözetim altında çalıştığı sınırlı bir dönemdir. Stajı yapan kişiye stajyer denir. Çoğu birkaç haftadan birkaç aya kadar sürer, ülkeye göre ücretli veya ücretsiz olabilir ve birçoğu önceden deneyim istemez. Makale ayrıca Türkiye'de zorunlu stajı ve yerel staj platformlarını ele alır.
 
 **SSS (Sıkça Sorulan Sorular):**
-S: Deneyimsiz olarak staj bulabilir misiniz?
-C: Evet. Giriş seviyesi stajların büyük çoğunluğu önceden profesyonel deneyim gerektirmez — bunlar zaten ilk deneyiminiz olması için tasarlanmıştır. Beklenen şey; alana gerçek bir ilgi duyduğunuzu göstermeniz, profesyonel iletişim kurabilmeniz ve zamanınızı yönetebileceğinize dair bir işaret vermenizdir. CV geçmişiniz olmadığında, güçlü bir ön yazı ve temel işleri yapmaya istekli olmanız yeterlidir.
+S: Stajyer nedir?
+C: Stajyer, genellikle öğrenciyken veya mezuniyetten kısa süre sonra, sınırlı bir süre gözetim altında çalışarak mesleği öğrenen kişidir.
 
-S: Staj için kaç yaşında olmak gerekir?
-C: Geleneksel stajların büyük çoğunluğu 18 yaş ve üzeri üniversite öğrencilerine yöneliktir. Ancak fellowship gibi yapılandırılmış programlar genellikle 14-15 yaşından itibaren öğrencileri kabul eder ve eşdeğer veya daha iyi sonuçlar sunar: gerçek proje çalışması, adlandırılmış bir danışman ve resmi belgeler. 18 yaşın altındaysanız, standart kurumsal stajlara başvurmak yerine gençlere yönelik programları arayın.
+S: Üniversite stajı nedir?
+C: Eğitiminizle bağlantılı stajdır. Programınıza göre zorunlu olabilir, kredi sağlayabilir veya isteğe bağlı olabilir. Genellikle üniversitenin onayı ve bir değerlendirme gerekir.
+
+S: Staj ne kadar sürer?
+C: Ülkeye, üniversiteye ve kuruma göre birkaç haftadan birkaç aya kadar sürer. Fransa'da öğrenci stajları, kurum ve öğretim yılı başına en fazla 6 ay olabilir. Zorunlu stajınız varsa süreyi bölümünüzden öğrenin.
+
+S: Stajlar ücretli mi?
+C: Ülkeye ve staj türüne bağlıdır. Birleşik Krallık'ta işçi statüsündeki stajyerlere, bazı istisnalar dışında, normalde asgari ücret ödenmelidir. Fransa'da 2 aydan uzun öğrenci stajlarında asgari bir ödeme gerekir. Koşulları yazılı alın.
+
+S: Staj iş deneyimi sayılır mı?
+C: Staj olduğunu belirterek özgeçmişinize yazabilirsiniz. Resmî kabul; işverene, ülkeye ve başvuru kurallarına bağlıdır. Tarihleri, saatleri ve görevleri gösteren bir belge isteyin.
+
+S: Deneyimsiz staj bulunabilir mi?
+C: Evet. Birçok öğrenci stajı iş deneyimi istemez. Kuruma yönelik somut ilginizi, derslerde veya kendi projelerinizde kullandığınız becerileri ve uygun olduğunuz saatleri gösterin.
+
+S: Staj yapmak için kaç yaşında olmak gerekir?
+C: Yerel yasalara, kuruma ve staj türüne bağlıdır. Birçoğu üniversite öğrencilerine yöneliktir. 18 yaşın altındaysanız asgari yaşı, saat sınırlarını ve aile veya okul iznini sorun.
 
 S: Staj ile fellowship arasındaki fark nedir?
-C: Staj, genellikle bir şirkette günlük görevlere yardım ettiğiniz geçici bir yerleşimdir; çoğunlukla yapılandırılmış bir müfredat ya da garantili bir sonuç içermez. Fellowship ise tanımlanmış çıktıları, resmi bir gözetim düzenlemesi ve belgelenmiş sonuçları olan daha yapılandırılmış bir programdır — genellikle bir referans mektubu veya sertifika. Fellowship'ler genellikle öğrenciler için özel olarak tasarlandığından genç adaylar için daha erişilebilirdir.
-
-S: Deneyimsiz bir staj başvurusuna ne eklemeliyim?
-C: Üç şeye odaklanın: ilgili beceriler (dersler, kişisel projeler veya gönüllülük yoluyla edinilmiş olsa bile), kuruluşa ve role özgü gösterilmiş ilgi, ve ne öğrenmek istediğinizin net bir ifadesi. Kuruluşa özgü, öz ve iyi yazılmış bir ön yazı her zaman genel bir yazının önüne geçer. İlgili proje çalışmanız varsa — kendi inisiyatifinizle yapılmış olsa bile — dahil edin.
+C: Staj, bir kurumda geçici ve gözetimli çalışmadır. Fellowship ise genellikle projeleri, mentorluğu veya öğrenme hedefleri belirli bir programdır. Kimin ödediğini kontrol edin: bazıları burs verir, bizimki dahil bazıları ücretlidir.
 
 ---
 
