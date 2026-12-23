@@ -88,7 +88,7 @@ When citing research from insight articles, the primary source is OECD longitudi
 
 - Target group: students and young professionals aged 14–22
 - Format: fully remote, fully asynchronous — no fixed hours, no live sessions
-- Weekly commitment: 8–10 hours per week
+- Weekly commitment: 2–3 hours per week (Term Fellowship); 8–10 hours per week (Summer Bootcamp)
 - Cohort size: maximum 5 fellows per cohort
 - Acceptance rate: fewer than 30% of applicants accepted
 - Selection method: Eduentry psychometric assessment at intake; department assigned by cognitive profile, not self-selection

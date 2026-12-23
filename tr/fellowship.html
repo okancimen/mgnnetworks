@@ -1174,11 +1174,11 @@
 
     <!-- SUMMER BOOTCAMP -->
     <div class="price-card featured reveal reveal-delay-2">
-      <div class="price-badge price-badge-urgent" id="summer-cohort-badge">Sonraki kohort: 1 Temmuz — 3 yer kaldı</div>
+      <div class="price-badge price-badge-urgent" id="summer-cohort-badge">Sonraki kohort: 1 Temmuz 2027</div>
       <div class="price-label">Yaz Bootcamp'ı</div>
       <div class="price-amount">$2,000</div>
       <div class="price-period">tek seferlik · 6 hafta</div>
-      <div class="price-time">Haftada 10–12 saat *</div>
+      <div class="price-time">Haftada 8–10 saat *</div>
       <ul class="price-features">
         <li>Canlı portföy şirketlerinden proje brifleri</li>
         <li>48 saat içinde kıdemli mentör incelemesi</li>
@@ -1654,13 +1654,13 @@
     if (!badge) return;
     var now = new Date();
     var year = now.getFullYear();
-    if (now.getMonth() >= 8) year += 1;
+    if (now.getMonth() >= 6) year += 1;
     var lang = document.documentElement.lang;
     var labels = {
-      'en':'Next cohort: June '+year,'es':'Próxima cohorte: Junio '+year,
-      'fr':'Prochaine cohorte : Juin '+year,'tr':'Sonraki kohort: Haziran '+year,
-      'zh-Hans':'下一批次：'+year+'年6月','ar':'الدفعة القادمة: يونيو '+year,
-      'ru':'Следующая когорта: Июнь '+year,
+      'en':'Next cohort: 1 July '+year,'es':'Próxima cohorte: 1 de julio de '+year,
+      'fr':'Prochaine cohorte : 1er juillet '+year,'tr':'Sonraki kohort: 1 Temmuz '+year,
+      'zh-Hans':'下一批次：'+year+'年7月1日','ar':'الدفعة القادمة: 1 يوليو '+year,
+      'ru':'Следующая когорта: 1 июля '+year,
     };
     badge.textContent = labels[lang] || labels['en'];
   })();
