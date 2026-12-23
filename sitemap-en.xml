@@ -392,4 +392,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mgnnetworks.com/en/insights/internship-in-the-age-of-ai.html"/>
   </url>
 
+  <url>
+    <loc>https://mgnnetworks.com/en/insights/internship-while-studying.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://mgnnetworks.com/en/insights/internship-while-studying.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mgnnetworks.com/en/insights/internship-while-studying.html"/>
+  </url>
+
 </urlset>

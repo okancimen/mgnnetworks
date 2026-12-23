@@ -634,6 +634,31 @@ A: Yes — the majority of Singapore remote internships are open to applicants a
 
 ---
 
+## Can You Do an Internship While Studying?
+URL: https://mgnnetworks.com/en/insights/internship-while-studying.html
+
+Around 10 hours a week or fewer is a sensible starting point during term. Covers a sample 8-hour week, term-time vs holiday vs remote options, student visa work limits (UK, US, Australia, Singapore, EU) with sources, academic credit, planning around exams, and questions to ask an employer. States that the MGN fellowship is a programme participants pay for, not a paid internship. Includes 6 FAQs. English only.
+
+Q: Can I do an internship while studying full time?
+A: Yes. Many students do, usually part time in term and with longer hours in the holidays. Check three things first: how many hours you can spare in a normal teaching week, whether your school or university has its own limit, and, if you study on a visa, what your permission allows.
+
+Q: How many hours a week should a student intern during term?
+A: Around 10 hours a week or fewer is a sensible starting point. A 2018 study of 1,304 undergraduates at a large UK institution found better grades among students working 1–10 hours a week than among those not working, and significantly worse grades only above 30 hours. The authors stress that this does not prove cause and effect.
+
+Q: Can international students do an internship while studying?
+A: Often, but the limits depend on the country, your course and your visa. UK degree-level students with a Student visa can generally work up to 20 hours a week in term time, while Australia allows 48 hours a fortnight. Unpaid, remote and course-related internships can be treated differently, so ask your international student office before you accept.
+
+Q: Can I get academic credit for an internship?
+A: Sometimes. Your school or university decides, not the employer. Ask before you start, because many institutions need to approve the placement, the supervisor and the assessment in advance.
+
+Q: Can high school students do an internship while studying?
+A: Yes, where local law and the employer allow it. Minimum ages, permitted hours and parental consent rules vary by country. Short, flexible or project-based placements are usually easier to fit around school than fixed office hours.
+
+Q: Is the Magenta Networks fellowship a paid internship?
+A: No. The Global Career Fellowship is a programme that participants pay for: $1,500 per month for the Term Fellowship or $2,000 for the six-week Summer Bootcamp. It is not a salaried job. If you need to earn money while studying, look for a paid internship or a part-time job instead.
+
+---
+
 ## Internship in the Age of AI — Why It Matters More Than Ever
 URL: https://mgnnetworks.com/en/insights/internship-in-the-age-of-ai.html
 
