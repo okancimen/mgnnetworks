@@ -223,17 +223,18 @@ C: Evet — uzaktan staj veya burs programından alınan referans mektubu tam ge
 
 ---
 
-## Fellowship Programı Nedir ve Nasıl Başvurulur?
+## Fellowship Nedir? Anlamı, Türleri ve Burstan Farkı
 URL: https://mgnnetworks.com/tr/insights/what-is-a-fellowship-program-and-how-to-apply.html
 
-Fellowship, tanımlı bir müfredatı, açık öğrenme hedefleri ve resmi değerlendirmesi olan yapılandırılmış bir programdır. Stajdan farkı: katılımcının gelişimi etrafında şekillendirilmiştir; referans mektubu veya sertifika ile sonuçlanır. MGN Global Career Fellowship'e seçimde üç temel kriter: motivasyon, girişimcilik, koçlanabilirlik.
-
-**Temel veriler:**
-- 1 — Motivasyon (seçici sinyal)
-- 2 — Girişimcilik (seçici sinyal)
-- 3 — Koçlanabilirlik (seçici sinyal)
+Fellowship, bir kişinin eğitimini, araştırmasını, uzmanlık eğitimini veya mesleki gelişimini destekleyen, süresi belirli bir destek ya da programdır. Bazıları size ödeme yapar, bazıları ödeme yapmaz, bazıları ise katılım ücreti alır. Başvurmadan önce kimin ödeme yaptığını mutlaka kontrol edin.
 
 **SSS (Sıkça Sorulan Sorular):**
+S: Fellowship Türkçede ne anlama gelir?
+C: Tek bir karşılığı yoktur. Bağlama göre araştırma bursu, tıpta uzmanlık sonrası ileri eğitim veya mesleki gelişim programı anlamına gelebilir. Günlük İngilizcede arkadaşlık anlamına da gelir.
+
+S: Tıpta fellowship nedir?
+C: Bir doktorun uzmanlık eğitimini tamamladıktan sonra, genellikle daha dar bir alanda çalışmak için aldığı ileri eğitimdir. Koşullar ve süre ülkeye ve uzmanlık alanına göre değişir.
+
 S: Fellowship ile staj arasındaki fark nedir?
 C: Staj genellikle kuruma iş çıktısı odaklı kısa dönemli bir yerleşimi ifade eder; siz orada bir görevi yerine getirirsiniz. Fellowship'te ise kişisel gelişim ön plandadır: mentörler, tanımlanmış projeler ve düzenli geri bildirimle sizin büyümeniz etrafında şekillendirilmiş resmi bir yapı bulunur. Fellowship'ler aynı anda hem öğrencilere hem de mezunlara açık olma eğilimindedir; kâr amacı gütmeyen kuruluşlar, vakıflar ve uluslararası organizasyonlarda yaygındır.
 
@@ -241,10 +242,10 @@ S: Üniversite öğrencisiyken fellowship'e başvurabilir miyim?
 C: Evet — pek çok fellowship programı tam olarak kayıtlı öğrenciler veya yeni mezunlar için tasarlanmıştır. Uygunluk kriterleri programa göre değişir: bazıları tam zamanlı kayıt şartı ararken, bazıları mezuniyetten sonraki iki yıl içindeki adayları kabul eder. MGN Global Career Fellowship gibi programlar 14 yaşından itibaren açıktır. Başvurmadan önce her programın uygunluk kriterlerini dikkatlice kontrol edin.
 
 S: Fellowship programları ücretli midir?
-C: Programa göre değişir. Akademik ve sivil toplum kuruluşu fellowship'leri genellikle maaş yerine yaşam masraflarını karşılamak üzere burs öder. Kurumsal fellowship'ler staj düzeyinde ücret sunabilir. Bazı fellowship'ler ücretsizdir ama başka değerler sunar: yapılandırılmış mentorluk, uluslararası deneyim, resmi referans mektubu ve profesyonel ağlara doğrudan erişim. Tanınmış bir kurumdan CEO imzalı güçlü bir referans mektubu, küçük bir bursun çok ötesinde değer taşıyabilir.
+C: Programa göre değişir. Birçok akademik fellowship okul ücretini karşılar veya düzenli ödeme yapar; bazı şirket programları maaş verir. Bazıları ise ödeme yapmaz veya katılım ücreti alır. MGN Global Career Fellowship, katılımcının ücret ödediği bir programdır: aylık $1,500 veya 6 haftalık Summer Bootcamp için $2,000.
 
 S: Fellowship programları ne kadar rekabetçidir?
-C: Önemli ölçüde değişir. Rhodes, Fulbright veya Chevening gibi hükümet ve vakıf fellowship'leri son derece rekabetçidir; kabul oranları %2'nin altında olabilir. Daha küçük, yeni veya özel fellowship'ler genellikle daha az başvuru alır. Önemli olan, en prestijli programlara değil, profilinizin gerçekten uyduğu programlara başvurmaktır.
+C: Programa, ülkeye ve yıla göre çok değişir. En tanınmış uluslararası programlar, kontenjanlarından çok daha fazla başvuru alır. Kurumun başvuru ve kabul sayılarını yayımlayıp yayımlamadığına bakın; profilinize uyan daha az bilinen programlara da başvurun.
 
 S: Fellowship kişisel beyanına ne yazmalıyım?
 C: Fellowship kişisel beyanı üç soruyu net bir şekilde yanıtlamalıdır: Neden bu program? Program süresince ne katkı sağlayacaksınız? Ne kazanmak istiyorsunuz ve bu bir sonraki adımınızla nasıl bağlantılı? Genel ifadelerden kaçının. Kuruluşun çalışmalarına özellikle atıfta bulunun, ilginizi çeken bir projeyi veya sorunu belirtin ve üzerinde çalıştığınız somut bir hedefi tanımlayın. Seçiciler yüzlerce beyan okur — özgün ve dürüst olan her zaman cilalı ve genel olandan daha etkilidir.
@@ -253,7 +254,13 @@ S: Fellowship programı ne kadar sürer?
 C: Fellowship süresi büyük ölçüde değişir. Kısa dönemli fellowship'ler standart bir staja benzer şekilde 4–12 hafta sürer. Çoğu yapılandırılmış fellowship 3–6 ay sürer. Akademik ve politika fellowship'leri 9–12 ay ya da daha uzun olabilir. Programı değerlendirirken sürenin anlamlı bir referans mektubu ve ileride ayrıntılı olarak anlatabilecağiniz bir çıktı üretmeye yetecek kadar uzun olup olmadığını kontrol edin.
 
 S: Fellowship ile burs arasındaki fark nedir?
-C: Burs, belirli bir hedef için finansal destek sağlar — eğitim ücreti, araştırma projesi veya seyahat gibi. Fellowship ise bir deneyim programıdır: belirli bir çalışma ortamında görev yaparsınız. Pek çok fellowship bir burs da içerir — yani katılımcılara hem yerleştirme hem finansal destek sunulur. Ancak her burs bir fellowship değildir; burs yalnızca finansal destekken, fellowship deneyim kazanımını ön plana alır.
+C: Burs genellikle bir eğitimin masraflarını karşılamaya yardımcı olur. Fellowship daha çok lisansüstü eğitimi, araştırmayı veya mesleki gelişimi destekler ve proje ya da eğitim içerebilir. Kavramlar örtüşür; neyin karşılandığını ve karşılığında ne yapmanız gerektiğini kontrol edin.
+
+S: 14 yaşındaki bir kişi fellowship programına başvurabilir mi?
+C: Evet, ancak seçenekler sınırlıdır; çünkü çoğu program üniversite öğrencilerine, mezunlara veya çalışanlara yöneliktir. MGN Global Career Fellowship 14–22 yaş arası öğrencileri kabul eder ve sizin ücret ödediğiniz bir programdır. Yaş sınırını ve veli onayı gerekip gerekmediğini her zaman kontrol edin.
+
+S: Hangi fellowship'ler iş deneyimi olmayan başvurucuları kabul eder?
+C: Yapılandırılmış fellowship programları — çoğu stajın aksine — eğitim etrafında kurulmuştur, bu nedenle genellikle önceden iş deneyimi olmayan başvurucuları kabul eder. Gerektirdikleri şey tutarlı bir motivasyon, belirli bir uygunluk (MGN Term Fellowship için haftada 2–3 saat, Summer Bootcamp için 8–10 saat) ve tanımlı bir çıktıyı tamamlayabileceğinize dair kanıttır. MGN Global Career Fellowship, önceki profesyonel geçmişi olmayan ilk kez başvuranları açıkça kabul eder.
 
 ---
 

@@ -506,20 +506,20 @@ A: Most students applying to university have limited formal work experience, and
 
 ---
 
-## What Is a Fellowship Programme — and How Do You Apply?
+## What Is a Fellowship? Meaning, Types and How to Apply
 URL: https://mgnnetworks.com/en/insights/what-is-a-fellowship-program-and-how-to-apply.html
 
-A fellowship is a structured professional development programme where the primary focus is the fellow's growth rather than the organisation's output needs. This article defines fellowships precisely, distinguishes them from internships and graduate schemes with a comparison table, describes the six main types, explains what fellowship selectors look for, and provides an eight-step application process. The article covers what happens during a fellowship, how to convert one into a full-time role or further credential, and details the Magenta Networks Global Career Fellowship specifically as a case study of a structured programme for 14–22-year-olds.
+A fellowship is a time-limited award or programme that supports a person’s study, research, specialist training or professional development. Some fellowships pay you, some are unpaid, and some charge a fee, so always check who pays before you apply.
 
 **Key data points:**
 - Fellowship programmes: typically 3–12 months; often no prior experience required; focus on fellow's development; run by NGOs, foundations, and startups
 - Internship programmes: typically 6–12 weeks; experience often required; focus on organisation's output; run by corporations
 - Graduate schemes: typically 12–24 months; degree required; focus on organisational fit; run by large corporations
-- The Magenta Networks Global Career Fellowship: 5 months (Term) or 6 weeks (Summer); open from age 14; no prior experience required; under 30% acceptance rate; signed reference letter on completion with permanent verification URL
+- The Magenta Networks Global Career Fellowship: 5 months (Term) or 6 weeks (Summer); open from age 14; no prior experience required; participants pay $1,500/month (Term) or $2,000 (Summer Bootcamp); signed reference letter on completion with permanent verification URL
 
 **FAQ:**
 Q: What is a fellowship programme?
-A: A fellowship is a structured professional development programme where the primary goal is the fellow's development — building verifiable skills, producing documented outputs, and earning a formal credential on completion. Unlike internships (where the primary goal is the organisation's output) or graduate schemes (which focus on organisational fit and long-term employment), fellowships are designed around what the participant gains. They typically involve fixed deliverables, mentor oversight, defined milestones, and a credential on completion — usually a reference letter from a named professional, a certificate, or both. Fellowship programmes are more common in NGOs, foundations, government agencies, and early-stage companies than in large corporations, and they are more frequently open to candidates without prior formal experience.
+A: In education and work, a fellowship is a time-limited award or programme that supports study, research, specialist training or professional development. In everyday English, the word also means friendship or a group of people with a shared interest.
 
 Q: What is the difference between a fellowship and an internship?
 A: The clearest distinction is in primary purpose. An internship exists primarily to serve the organisation's output needs — the intern produces work that the company uses. The experience the intern gains is a secondary benefit. A fellowship exists primarily to develop the fellow — the deliverables are real, but the programme is designed around what the participant learns and can demonstrate on completion. This distinction has practical consequences: fellowships are more likely to include formal feedback mechanisms, defined learning outcomes, and a credential issued specifically for the participant's future applications. Fellowships are also more frequently open to candidates with no prior experience, because the selection criterion is potential rather than prior performance.
@@ -538,6 +538,18 @@ A: Yes, through two routes. Direct conversion: some fellowship programmes are ex
 
 Q: Who is eligible for the Magenta Networks Global Career Fellowship?
 A: Students and young professionals aged 14–22. No prior work experience is required. The programme is fully remote and asynchronous, running 2–3 hours per week (Term Fellowship) or 8–10 hours per week (Summer Bootcamp), making it compatible with school or university schedules. Selection involves a psychometric assessment (Eduentry) which also determines department placement — applicants do not select their own department. The acceptance rate is under 30%. New cohorts open on the 1st of each month, with rolling application review. The programme is Singapore-registered (Magenta Networks Pte Ltd, UEN 201540366Z), and the reference letter issued on completion is signed by the Managing Director, Okan Cimen, with a permanent verification URL at mgnnetworks.com/verify/.
+
+Q: What is a medical fellowship?
+A: It is advanced training that a doctor does after completing a residency, usually to work in a subspecialty. Requirements and length vary by country and specialty.
+
+Q: Are fellowship programs paid?
+A: It depends. Many academic fellowships cover tuition or pay a stipend, and some corporate fellowships pay a salary. Others are unpaid or charge a fee. The MGN Global Career Fellowship is a programme the participant pays for: $1,500 a month, or $2,000 for the 6-week Summer Bootcamp.
+
+Q: How competitive are fellowship programs?
+A: It varies widely by programme, country and year. Well-known international awards receive far more applications than they have places. Check whether the organiser publishes its application and award figures, and apply to programmes that fit your profile as well as famous ones.
+
+Q: What is the difference between a fellowship and a scholarship?
+A: A scholarship usually helps to pay for a course of study. A fellowship more often supports graduate study, research or professional development, and may involve projects or training. The terms overlap, so check what is funded and what you must do in return.
 
 ---
 
