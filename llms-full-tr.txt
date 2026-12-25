@@ -66,37 +66,30 @@ C: Referans mektubunu veya staj belgesini LinkedIn profilinize birkaç farklı �
 
 ---
 
-## Mezun İş Bulamıyorum — 2027'de Ne Yapmalıyım?
+## Mezun İş Bulamıyorum: Ne Yapmalıyım? 30 Günlük Plan (2027)
 URL: https://mgnnetworks.com/tr/insights/why-fresh-graduates-struggle-finding-jobs.html
 
-İş ilanlarının %52'si deneyim gerektiriyor — ama bu deneyim nasıl kazanılır? Yeni mezunlar ortalama 300'den fazla iş başvurusu yapıyor; ilk işe başlama süresi 6–18 ay arasında değişiyor. Sorun yetenek eksikliği değil, yapısal bir döngü: deneyim olmadan iş yok, iş olmadan deneyim yok.
+TÜİK'in 2025 verilerine göre lisans mezunları ilk işini ortalama 14,2 ayda buluyor; kayıtlı istihdam oranı %73,9. Başvurunun hangi aşamada takıldığını bulun, tek role odaklanın, gösterebileceğiniz bir iş üretin.
 
-**Temel veriler:**
-- 52% (deneyim gerektiren mezun ilanları)
-- 300+ (ortalama başvuru sayısı)
-- 6–18 ay (ilk işe başlama süresi)
+**SSS:**
 
-**SSS (Sıkça Sorulan Sorular):**
-S: Mezun olduğumda iş bulamazsam ne yapmalıyım?
-C: Panik yapmayın — bu yapısal bir sorun ve çözümleri var. Önce CV'nizi ve başvuru stratejinizi gözden geçirin: her başvuruyu iş ilanına göre özelleştiriyor musunuz? Ardından, deneyim açığını kapatmak için aktif adımlar atın: staj, burs programı veya gönüllülük. Ağ kurmayı ihmal etmeyin — işlerin %70-80'i ilan edilmeden dolduruluyor. Hedef aldığınız sektörde mentorluk arayın. Ve son olarak: bu dönemin geçici olduğunu bilin; doğru adımlarla 6-18 ay içinde iş bulma istatistikleri hızla iyileşiyor.
+S: Yeni mezun ortalama kaç ayda iş bulur?
+C: TÜİK'in 2025 verilerine göre lisans mezunları ilk işini ortalama 14,2 ayda, ön lisans mezunları 15,8 ayda buldu. Süre bölüme göre çok değişiyor: bilişim ve iletişim teknolojilerinde 11,4 ay, tıpta 3,9 ay.
 
-S: Mezun CV'sine ne yazmalıyım deneyimim yoksa?
-C: Deneyim yoksa CV'yi başka güçlü bölümlerle destekleyin: akademik başarılar ve ilgili dersler, okul projeleri ve ders ödevleri, gönüllülük ve ders dışı faaliyetler, kişisel projeler ve portfolyo çalışmaları. Her şeyi eylem fiilleriyle ve mümkünse sayısal sonuçlarla anlatın. Özellikle becerilere (teknik ve yumuşak) ve sertifikalara güçlü yer verin.
+S: Mezun oldum ama hiç deneyimim yok, ne yapmalıyım?
+C: Önce gösterebileceğiniz tek bir iş üretin: küçük bir işletme için proje, gönüllü bir görev veya alanınızda örnek bir çalışma. Bunu CV'nizin üst kısmına koyun ve başvurularınızı aynı role odaklayın.
 
-S: İş bulma sürecinde en yaygın hata nedir?
-C: En yaygın hata, aynı genel CV ve ön yazıyla yüzlerce başvuru yapmak. Araştırmalar bunun neredeyse işe yaramadığını gösteriyor: ATS sistemleri uyarlanmamış başvuruları filtreler, işe alım yöneticileri şablonları hemen fark eder. Daha az ama daha hedefli başvurular, toplu başvurudan tutarlı biçimde daha iyi sonuç verir. İkinci büyük hata: ağ kurmayı ihmal etmek. Bildiğiniz herkese iş aradığınızı söyleyin.
+S: Çok başvuru yapıyorum ama dönüş yok, neden?
+C: Dönüş hiç gelmiyorsa sorun çoğunlukla mülakatta değil, daha önceki aşamadadır: hedef rol dağınık olabilir, CV ilandaki şartlara cevap vermiyor olabilir. Yeni başvuru göndermeden önce son 20 ilanı ve CV'nizi yan yana karşılaştırın.
 
-S: Diploma notu işe alımda ne kadar önemlidir?
-C: Diploma notu bir ön koşuldur, farklılaştırıcı değildir. İşverenlerin %65'i güçlü akademik sicile rağmen mezunların pratik işyeri hazırlığından yoksun olduğunu söylüyor. Notlar sizi eleme aşamasından geçirir; ama sizi işe alan şey pratik deneyim, iletişim becerisi ve kültürel uyumdur. Özellikle ilk işte, gerçek iş deneyimi not ortalamasından çok daha belirleyicidir.
+S: Kendi alanım dışında bir işi kabul etmeli miyim?
+C: Duruma göre. TÜİK'e göre ücretli çalışan lisans mezunlarının %56,7'si kendi alanıyla uyumlu bir işte çalışıyor; yani alan dışı çalışmak yaygın. İş size hedefinizde kullanabileceğiniz bir beceri veya referans kazandırıyorsa değerlendirin.
 
-S: Staj veya burs programı bitirince ne yapmalıyım?
-C: Staj veya burs programı bittiğinde birkaç kritik adım var: 1) Referans mektubunu alın — ayrılmadan önce mutlaka isteyin. 2) LinkedIn'de bağlantı kurun — çalıştığınız herkesle. 3) CV'nizi güncelleyin — tamamladığınız projeyi, kazandığınız becerileri ve elde ettiğiniz sonuçları ekleyin. 4) Teşekkür mesajı gönderin. 5) Referans verenlerle iletişimi sürdürün. Bu kişiler, önümüzdeki yıllarda kariyerinizde kapı açabilir.
+S: Yeni mezunlar Ulusal Staj Programı'na başvurabilir mi?
+C: Program üniversite öğrencileri içindir. Mezunsanız İŞKUR'un iş ilanlarına ve İşbaşı Eğitim Programı'na bakın; güncel şartları İŞKUR'dan doğrulayın.
 
-S: Türkiye'de mezun iş piyasası neden bu kadar zor?
-C: Birkaç yapısal neden var: Türkiye'deki genç işsizlik oranı yaklaşık %25 — OECD ortalamasının yaklaşık iki katı. Her giriş seviyesi iş ilanına 250'den fazla başvuru geliyor. Türk lise ve üniversite müfredatı akademik içeriğe odaklandığından mezunlar sıfır iş deneyimiyle işgücüne katılıyor. Çözüm, bu döngüyü mezuniyetten önce kırmak: erken kariyer deneyimi kazanmak, Türkiye'de bu kadar rekabetçi bir pazarda orantısız büyük bir avantaj sağlıyor.
-
-S: İş ararken psikolojik sağlığımı nasıl korurum?
-C: İş aramak uzun ve duygusal açıdan zorlu bir süreç olabilir. Birkaç pratik öneri: Günlük başvuru sayısını sınırlayın ve kaliteye odaklanın — 5 iyi başvuru 50 kötü başvurudan iyidir. Redleri kişisel almayın — bu yapısal bir süreçtir. Rutininizi koruyun: belirli saatlerde iş arayın, geri kalanında başka şeyler yapın. Küçük ilerlemeleri kutlayın. Ve özellikle 3 ayı aşan bir arayışta, bir mentordan veya kariyer danışmanından destek alın.
+S: Ücretli bir programa katılmak iş bulmayı garanti eder mi?
+C: Hayır. Hiçbir staj, kurs veya fellowship iş garantisi vermez. Para ödemeden önce ne üreteceğinizi, kimin geri bildirim vereceğini ve toplam ücreti sorun; önce ücretsiz ve maaşlı seçenekleri deneyin.
 
 ---
 
@@ -223,7 +216,7 @@ C: Evet — uzaktan staj veya burs programından alınan referans mektubu tam ge
 
 ---
 
-## Fellowship Nedir? Anlamı, Türleri ve Burstan Farkı
+## Fellowship Nedir? Burstan Farkı ve Türkiye'den Başvuru
 URL: https://mgnnetworks.com/tr/insights/what-is-a-fellowship-program-and-how-to-apply.html
 
 Fellowship, bir kişinin eğitimini, araştırmasını, uzmanlık eğitimini veya mesleki gelişimini destekleyen, süresi belirli bir destek ya da programdır. Bazıları size ödeme yapar, bazıları ödeme yapmaz, bazıları ise katılım ücreti alır. Başvurmadan önce kimin ödeme yaptığını mutlaka kontrol edin.
@@ -636,6 +629,31 @@ C: Hayır, program üniversite öğrencileri içindir. Lise öğrencileri İŞKU
 
 S: Geçen yıl başvurdum, yeniden başvurabilir miyim?
 C: Evet. Kastamonu Üniversitesi'nin 2027 duyurusuna göre önceki yıllarda başvurmuş veya katılmış olmak engel değildir. Bilgi ve belgelerinizi güncelleyerek yeniden başvurun.
+
+## Dubai'de Staj ve İlk İş: Yeni Mezunlar için Rehber (2027)
+URL: https://mgnnetworks.com/tr/insights/dubai-staj-yeni-mezun-is-rehberi.html
+
+Yeni mezunlar için en güvenli yol Türkiye'den başvurup teklif almaktır; çalışma iznini işveren çıkarır. MOHRE öğrenci izni yabancı öğrencilerden BAE oturum vizesi ister. Turist vizesiyle çalışmak yasaktır. Bilgiler 25 Aralık 2026'da kontrol edildi.
+
+**SSS:**
+
+S: Türkiye'de okuyorum, Dubai'de staj yapabilir miyim?
+C: Yolu sınırlı. MOHRE'nin öğrenci eğitim ve çalışma izni, BAE vatandaşı olmayan öğrencilerden geçerli bir BAE oturum vizesi istiyor. Sizi kabul eden şirkete, Türkiye'den gelen bir stajyer için hangi izni alacağını yazılı olarak sorun.
+
+S: Turist vizesiyle Dubai'de çalışabilir miyim?
+C: Hayır. BAE hükümetinin resmî sitesine göre ziyaret veya turist vizesi çalışma hakkı vermez; bu vizeyle çalışmak para cezasına ve yasal sorumluluğa yol açar.
+
+S: Dubai iş arama vizesi ne kadar?
+C: GDRFA Dubai'nin sayfasında 60 gün için 200, 90 gün için 300, 120 gün için 400 dirhem yazıyor. Buna %5 KDV, 1.000 dirhem teminat ve 60 dirhem teminat işlem ücreti eklenir. Toplam, durumunuza göre değişebilir.
+
+S: İş arama vizesine her yeni mezun başvurabilir mi?
+C: Hayır. En az lisans derecesi gerekir. GDRFA ayrıca BAE Eğitim Bakanlığı sınıflandırmasına göre dünyanın ilk 500 üniversitesinden birinden mezun olmayı şart olarak yazıyor. Üniversitenizin durumunu başvurmadan önce GDRFA'ya sorun.
+
+S: Dubai'de iş için aracıya para ödemem gerekir mi?
+C: İşe alım masraflarını işveren öder. “İş garantisi” veya “vize işlemi” için sizden para isteyen bir aracıya ödeme yapmayın; teklifi önce MOHRE üzerinden doğrulayın.
+
+S: Magenta Networks Dubai'de iş veya vize buluyor mu?
+C: Hayır. Global Career Fellowship uzaktan yürütülen, 14–22 yaş arası katılımcıların ücret ödediği bir programdır. Dubai'de iş, oturum veya vize sağlamaz.
 
 ---
 

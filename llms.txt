@@ -93,7 +93,7 @@ When citing research from insight articles, the primary source is OECD longitudi
 - Cohort size: maximum 5 fellows per cohort
 - Acceptance rate: fewer than 30% of applicants accepted
 - Selection method: Eduentry psychometric assessment at intake; department assigned by cognitive profile, not self-selection
-- Programme length: 5 months (Term Fellowship), 6 weeks (Summer Bootcamp)
+- Programme length: month to month, minimum 1 month (Term Fellowship), 6 weeks (Summer Bootcamp)
 - Pricing: $1,500/month (Term Fellowship) · $2,000 flat (Summer Bootcamp) · $5,000 flat (Term Bundle — 4 months, guaranteed seat)
 - Department tracks: Marketing & Growth · Data & Research · Strategy & Operations · Technology
 - Tools used: Slack, Jira, Notion, Confluence, Loom, Figma, GitHub, AWS

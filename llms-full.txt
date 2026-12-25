@@ -39,7 +39,7 @@
 - Cohort size: maximum 5 fellows per cohort
 - Acceptance rate: fewer than 30% of applicants accepted
 - Selection method: Eduentry psychometric assessment at intake; department assigned by cognitive profile, not self-selection
-- Programme length: 5 months (Term Fellowship), 6 weeks (Summer Bootcamp)
+- Programme length: month to month, minimum 1 month (Term Fellowship), 6 weeks (Summer Bootcamp)
 - Pricing: $1,500/month (Term Fellowship) · $2,000 flat (Summer Bootcamp) · $5,000 flat (Term Bundle — 4 months, guaranteed seat)
 - Department tracks: Marketing & Growth · Data & Research · Strategy & Operations · Technology
 - Tools used: Slack, Jira, Notion, Confluence, Loom, Figma, GitHub, AWS
@@ -515,7 +515,7 @@ A fellowship is a time-limited award or programme that supports a person’s stu
 - Fellowship programmes: typically 3–12 months; often no prior experience required; focus on fellow's development; run by NGOs, foundations, and startups
 - Internship programmes: typically 6–12 weeks; experience often required; focus on organisation's output; run by corporations
 - Graduate schemes: typically 12–24 months; degree required; focus on organisational fit; run by large corporations
-- The Magenta Networks Global Career Fellowship: 5 months (Term) or 6 weeks (Summer); open from age 14; no prior experience required; participants pay $1,500/month (Term) or $2,000 (Summer Bootcamp); signed reference letter on completion with permanent verification URL
+- The Magenta Networks Global Career Fellowship: month to month, minimum 1 month (Term) or 6 weeks (Summer); open from age 14; no prior experience required; participants pay $1,500/month (Term) or $2,000 (Summer Bootcamp); signed reference letter on completion with permanent verification URL
 
 **FAQ:**
 Q: What is a fellowship programme?
