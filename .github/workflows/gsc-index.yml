@@ -1,4 +1,5 @@
-name: Submit URLs to Google Search Console
+# Google is told by the shared daily job in the eduentry repository (okancimen/assessment).
+name: Submit URLs to Bing and Yandex
 
 on:
   push:
@@ -13,16 +14,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-
-      - name: Install dependencies
-        run: npm install
-        working-directory: scripts
-
-      - name: Write service account key
-        run: echo '${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}' > scripts/gsc-service-account.json
-
-      - name: Submit URLs to Google
-        run: node scripts/gsc-index.js
 
       - name: Submit URLs to IndexNow
         run: node scripts/indexnow.js
