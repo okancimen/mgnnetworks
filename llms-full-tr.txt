@@ -307,33 +307,28 @@ C: Hayır — önemli farklar var. Staj bir şirkette kısa dönemli yerleşimdi
 
 ---
 
-## Ergen İçin İş Deneyimi Önemli mi? — OECD Araştırması Neler Söylüyor
+## Lisede Çalışmak Faydalı mı? Yasal Sınırlar ve OECD Verileri
 URL: https://mgnnetworks.com/tr/insights/does-work-experience-matter-for-teenagers.html
 
-OECD Kariyer Hazırlığı projesi, 10 ülkede gençleri 15 yaşından 30'lu yaşlarına kadar izledi. Bulgu: ergenlikte yarı zamanlı çalışan gençler Kanada'da 30 yaşında %5, Avustralya'da 26 yaşında %8 daha fazla kazandı. 16 yaşından önce staj yapanlar, yapmayanlara göre %50 daha düşük işsizlik oranına sahip. Optimal çalışma miktarı: haftada 10–15 saat.
+Türkiye'de İş Kanunu'nun 71. maddesi, okula devam eden çocukların ders döneminde günde en fazla 2, haftada en fazla 10 saat çalışmasına izin verir. 15 yaşını doldurmamış çocukların çalıştırılması yasaktır; 14 yaşını doldurmuş ve zorunlu ilköğretimini tamamlamış çocuklar hafif işlerde çalışabilir.
 
 **Temel veriler:**
-- 10 (incelenen ülke)
-- 15+ (yıllık boylamsal takip)
-- %40 (OECD genelinde 15 yaşında yarı zamanlı çalışan genç oranı)
-- +%8 (Avustralyalı genç gönüllüler için 26 yaşında kazanç avantajı)
-- %41 (Alman genç gönüllüler için 20'li yaşların başında daha düşük NEET riski)
-- 10–15 saat/hafta (akademik maliyet olmaksızın kariyer faydası için optimal bölge)
-- %82 (16 öncesi ve sonrası staj yapanların kariyer gelişimlerine yardımcı olduğunu söylemesi)
-- %50 (16 yaşından önce iş stajı tamamlayan İngiliz öğrencilerde daha düşük işsizlik)
+- +%5 (15 yaşında yarı zamanlı çalışan Kanadalı gençlerin 30 yaşındaki kazanç farkı, OECD)
+- +%8 (gönüllülük yapan Avustralyalı gençlerin 26 yaşındaki kazanç farkı, OECD)
+- %23,3 (Türkiye'de 2025'te ne eğitimde ne istihdamda olan 15–24 yaş grubu, TÜİK)
 
 **SSS (Sıkça Sorulan Sorular):**
 S: Gençlik dönemindeki iş deneyimi yetişkin kazançlarını gerçekten etkiliyor mu?
 C: Evet — ve bu etki on yıllar boyunca sürer. OECD Kariyer Hazırlığı projesi, on ülkede gençleri 15 yaşından 20'li yaşlarının sonlarına ve 30'lu yaşlarının başlarına kadar takip etti. Kanada'da, ergenlik döneminde yarı zamanlı iş deneyimi edinen gençler 30 yaşında ortalama %5 daha fazla kazandı. Avustralya'da ise gönüllülük yapan genç bireyler 26 yaşında %8 daha fazla kazandı. Bunlar marjinal farklılıklar değil; çalışma hayatı boyunca biriktirildiğinde önemli miktarlara ulaşıyor.
 
-S: Yarı zamanlı çalışmak gencimin notlarını olumsuz etkiler mi?
-C: Saatler dikkatli yönetilirse hayır. OECD araştırması net bir eşik belirliyor: haftada yaklaşık 10-15 saate kadar akademik performans üzerinde anlamlı olumsuz bir etki görülmüyor ve kariyer faydaları da gerçek. Bu eşiğin üzerinde — özellikle haftada 20 saatin üzerinde — akademik performans düşmeye başlıyor. İdeal nokta, bu aralık içinde kalan yarı zamanlı, sömestr dönemindeki çalışmadır.
+S: Yarı zamanlı çalışmak lise öğrencisinin notlarını düşürür mü?
+C: Saatler sınırlı kalırsa genellikle hayır. OECD, haftada 10–15 saati aşan çalışmanın akademik başarıyı zayıflatabileceği konusunda uyarıyor. Türkiye'de İş Kanunu'nun 71. maddesi, okula devam eden çocuklar için ders döneminde günde 2, haftada 10 saatlik bir üst sınır koyuyor. Bu yüzden Türkiye'de hedef haftada 10 saatin altında kalmak olmalı.
 
 S: Gönüllülük, üniversiteler ve işverenler için iş deneyimi sayılır mı?
 C: Evet — ve araştırmalar bunun ücretli çalışma kadar güçlü olduğunu gösteriyor. OECD boylamsal verileri, gönüllülük yapan gençlerin Almanya'da 20'li yaşlarının başında NEET olma olasılığının %41 daha düşük olduğunu ve Avustralya'da 26 yaşında gönüllü olmayanlara kıyasla %8 daha fazla kazandığını ortaya koydu. Üniversiteler de gönüllülüğe akademik sonuçların ötesinde inisiyatif, bağlılık ve toplumsal farkındalık göstergesi olduğu için yüksek değer veriyor.
 
 S: Bir gencin iş deneyimine başlaması için en iyi yaş nedir?
-C: OECD araştırması, 16 yaşından önce başlayan deneyimler için belirgin bir avantaja işaret ediyor. Birden fazla staj yapan öğrenciler — bir kısmı 16 öncesi, bir kısmı sonrası — %82'sinin bu deneyimleri kariyer açısından yararlı bulduğunu bildirdi; yalnızca 16 sonrası deneyimi olanlar için bu oran %50'ye düşüyor. Erken başlamak etkiyi katlanımlı hale getiriyor.
+C: OECD araştırması, 16 yaşından önce başlayan deneyimler için belirgin bir avantaja işaret ediyor. Birden fazla staj yapan öğrenciler — bir kısmı 16 öncesi, bir kısmı sonrası — %82'sinin bu deneyimleri kariyer açısından yararlı bulduğunu bildirdi; yalnızca 16 sonrası deneyimi olanlar için bu oran %50'ye düşüyor. Erken başlamak etkiyi katlanımlı hale getiriyor: her deneyim bir sonrakini elde etmeyi kolaylaştırıyor ve bir işveren için daha değerli kılıyor.
 
 S: Gençler için en değerli iş deneyimi türleri nelerdir?
 C: Net hedeflere sahip yapılandırılmış ve denetimli deneyimler en güçlü sonuçları üretiyor. OECD araştırması, gencin adlandırılmış bir danışmanı, tanımlanmış görevleri ve bir tür geri bildirimi ya da referansı olan resmi iş yerleştirmelerinin resmi olmayan, kendi kendine düzenlenmiş deneyimlerin önüne geçtiğini gösteriyor. Tanınan bir kuruluşta yapılan gönüllülük çalışması da buna yakın geliyor. En önemli olan şey deneyimin amaçlı olması, belgelenmiş olması ve gözlem yerine gerçek sorumluluk içermesidir.
@@ -530,28 +525,32 @@ C: Çoğu mezun işe alımı artık birden fazla filtre aşamasını içeriyor. 
 
 ---
 
-## Türk Öğrenciler İçin Yurt Dışı Üniversite Başvurusunda İngilizce CV Nasıl Yazılır
+## İngilizce CV Örneği: YKS ve Lise Diploması Nasıl Yazılır?
 URL: https://mgnnetworks.com/tr/insights/how-to-write-an-english-cv-for-university.html
 
-Türk adayların yurt dışı üniversite başvurularında yaptığı en yaygın hata: fotoğraf eklemek, Türkçe kısaltmaları açıklamamak, YKS puanını doğrudan yazmak. İngiltere, ABD ve Hollanda başvurularında fotoğraflı CV olumsuz sinyal verir. Fen Lisesi → "Science High School (selective state school specialising in STEM)" olarak ifade edilmeli.
+Diplomayı "Lise Diploması (Turkish High School Diploma)", notu "88.4/100" biçiminde yazın. YKS puanını tek başına yazmayın; güçlü bir sıralamayı sınavı açıklayarak ekleyin. CV her üniversitede gerekli değildir: UCAS formunda CV yükleme alanı yoktur, TU Delft uluslararası lisans başvurularında ister, Groningen'de fakülteye göre değişir.
 
-**Temel veriler:**
-- 1–2 sayfa (uluslararası üniversite başvurusu için CV uzunluğu)
-- 0 (eklenmesi gereken fotoğraf sayısı — İngiltere/ABD/Hollanda için)
-- 100 üzerinden not sistemi (Türkiye'de; uluslararası başvurularda belirtilmeli)
+**Temel veriler (lise diploması için yayımlanan notlar, Aralık 2026):**
+- York %70–86, Surrey %70 (BBB) – %85 (A*AA), Leeds %72–88, Warwick %80 (AAB) – %88 (A*AA), Liverpool en az %75
 
 **SSS (Sıkça Sorulan Sorular):**
 S: İngilizce CV'ye fotoğraf eklenmeli mi?
 C: Hayır. İngiltere, ABD ve Hollanda başvurularında CV'ye fotoğraf eklenmez. Bu, ayrımcılık karşıtı işe alım normlarının bir uzantısıdır ve Türk adaylar tarafından en sık yapılan hatalar arasındadır. Fotoğraflı bir CV, uluslararası kabul ofislerine başvurucunun bu normla tanışık olmadığını sinyaller. Almanya'da bazı geleneksel şirketler hâlâ fotoğraf bekleyebilir; ancak üniversite başvurularında bu kural geçerli değildir.
 
 S: YKS puanını İngilizce CV'ye eklemeli miyim?
-C: YKS puanını doğrudan eklemek genellikle anlamsızdır çünkü yurt dışı kabul ofisleri bu ölçeği tanımaz. Bunun yerine lise diploma ortalamanızı (örn. 92.4/100) veya sınıf sıralamanızı (örn. top 5% of graduating class) belirtmek çok daha anlamlıdır. Eğer YKS'de son derece üst bir dilimdeyseniz, bunu sıralamayla birlikte ödüller bölümünde kısaca belirtebilirsiniz.
+C: Tek başına puan yazmayın; yurt dışındaki okuyucu bu ölçeği bilmez. İncelediğimiz beş İngiliz üniversitesinin Türkiye sayfalarında koşul YKS değil, lise diploması notudur. Sıralamanız güçlüyse sınavı açıklayarak yazın: "YKS 2026 (Turkish national university entrance examination, about 2.4 million applicants) — ranked 4,850th, quantitative track". Bir program YKS belgesini resmî evrak olarak isterse onu CV'den ayrı gönderin.
 
 S: Türk lise diplomasını İngilizce CV'de nasıl belirtmeli?
-C: Okul türünüze göre şu İngilizce karşılıkları kullanabilirsiniz: Anadolu Lisesi → "Anatolian High School"; Fen Lisesi → "Science High School"; özel lise → "[Okul Adı] Private High School". Diploma için "Turkish National High School Diploma, [yıl], Grade Average: [not]/100" formatı uluslararası kabul ofislerinde en yaygın kullanılan tanımlamadır. MEB kısaltmasını kullanıyorsanız yanına "Turkish Ministry of National Education" açıklamasını ekleyin.
+C: "Lise Diploması (Turkish High School Diploma), 2026 — final grade 88.4/100" biçiminde yazın. Türkçe adı koruyun, çünkü üniversiteler Türkiye sayfalarında bu adı kullanıyor. Okul türünü de açıklayın: Anadolu Lisesi için "Anatolian High School", Fen Lisesi için "Science High School". Notun son sınıf mı yoksa dört yıllık ortalama mı olduğunu belirtin.
 
 S: Hiç iş deneyimim yoksa İngilizce CV'ye ne yazmalıyım?
 C: İş deneyimi bölümünü boş bırakmak yerine kaldırın ve yerine güçlü bir ders dışı etkinlikler bölümü oluşturun. MUN katılımları, olimpiyat başarıları, öğrenci konseyi rolleri, spor başarıları ve liderlik deneyimleri bu bölümü doldurabilir. Eğer hiçbir ders dışı etkinliğiniz yoksa bu bir CV sorunu değil içerik sorunudur: en kısa sürede yapılandırılmış bir program veya gerçek sorumluluk içeren bir rol edinin. Magenta Networks Yurtdışı Kariyer Bursu tam da bu boşluk için tasarlanmıştır.
+
+S: Üniversite başvuruları için CV ile özgeçmiş arasındaki fark nedir?
+C: Üniversite başvuruları bağlamında terimler bazen birbirinin yerine kullanılsa da ülke kuralına göre farklılık gösterir. CV (Curriculum Vitae), Birleşik Krallık, Avrupa, Avustralya ve Asya'nın büyük bölümünde standart terimdir — lisans öğrencileri için 1–2 sayfa olabilir ve akademik geçmişi eksiksiz kapsar. Özgeçmiş (résumé), ABD ve Kanada standardıdır — genellikle 1 sayfa ve daha beceri odaklıdır. CV'nin gerekip gerekmediği programa göre değişir; önce başvurduğunuz programın belge listesine bakın.
+
+S: Üniversite başvurusu için İngilizce CV'de tüm okul derslerimi listemeli miyim?
+C: Hayır — yalnızca güçlü ve ilgili sonuçları ekleyin. Genel nitelendirmenizi (IB puanı, A-Level sonuçları veya ulusal diploma sınav notları), elde edilen notları ve başvurduğunuz dereceyle doğrudan ilgili dersleri ekleyin. Sonuçlarınız karışıksa, en iyi performans gösterdiğiniz ve programınızla ilgili derslere odaklanın. Tüm dersleri yalnızca sonuçlar eşit biçimde güçlüyse listeleyin. İlgisiz derslerdeki düşük notları listelememek, gerekçelendirmeye çalışmaktan daha iyidir.
 
 ---
 
